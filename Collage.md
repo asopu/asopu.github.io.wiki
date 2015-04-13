@@ -36,7 +36,7 @@
 
 * ![](http://www.estero.co.nz/new/wp-content/uploads/2014/08/45901_new-zealand.jpg)
 
-* ![](http://www.themusiczoo.com/images/9-27-12/9332_Martin_LXK2_139612_1.jpg)
+* ![](https://lh5.googleusercontent.com/jngMklNePj5MgbLdBkZ0Ydcj2ReH3T9cNUD3qkgUoH0)
 
 
 * ![](http://lh3.googleusercontent.com/-ehK_9XkcCIs/AAAAAAAAAAI/AAAAAAAABfo/CVVYdGOhl1A/s512-c/photo.jpg)
@@ -44,5 +44,4 @@
 
 * ![](http://media-cache-ak0.pinimg.com/736x/26/91/26/269126c2dc76ce5e193de65945982398.jpg)
 
-
-* ![](https://lh5.googleusercontent.com/jngMklNePj5MgbLdBkZ0Ydcj2ReH3T9cNUD3qkgUoH0)
+* ![](http://www.themusiczoo.com/images/9-27-12/9332_Martin_LXK2_139612_1.jpg)
