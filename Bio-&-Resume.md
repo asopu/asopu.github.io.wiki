@@ -1,5 +1,13 @@
 # Bio
-Born and raised in Washington, attended BYU-Hawaii after high school, met my husband in Laie Hawaii, married in December 2010, welcomed daughter into world March 2012, began continuing education in 2014, welcoming second child in September 2015, graduation set for Fall 2016, hoping to move to New Zealand after graduation.
+* Born and raised in Washington.
+* Attended BYU-Hawaii after high school.
+* Met husband in Laie Hawaii.
+* Married in December 2010. 
+* Welcomed daughter into world March 2012.
+* Returned to complete education in 2014.
+* Welcoming second child in September 2015.
+* Graduation set for Fall 2016.
+* Hoping to move to New Zealand after graduation.
 
 
 # Resume
@@ -15,6 +23,11 @@ Born and raised in Washington, attended BYU-Hawaii after high school, met my hus
 4. Eastern Washington University
 
 ## Experience
+* 2 years working with children ages 7-12: CPR certified.
+* 4 years working in concessions/customer service: Extensive experience with international guests.
+* 2 years working as book keeper: Experience with Microsoft Excel and responsibly handling cash/checks/travelers checks.
+
+
 
 ## Skill Set
 * Organized
