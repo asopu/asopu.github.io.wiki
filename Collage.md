@@ -39,7 +39,7 @@
 * ![](http://www.themusiczoo.com/images/9-27-12/9332_Martin_LXK2_139612_1.jpg)
 
 
-*
+* ![](http://www.virtualoceania.net/tonga/photos/culture/tapa/to0200.jpg)
 
 
 *
